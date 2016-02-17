@@ -1,0 +1,1 @@
+Visit http://thetvdb.com/?tab=apiregister
